@@ -352,17 +352,6 @@
     "reactions": "10"
   },
   {
-    "thread_id": "1571996661142655036",
-    "title": "All Themes SMW FIX part 2",
-    "author_name": "JollyWay",
-    "author_id": "1546999553444548699",
-    "author_avatar_url": "https://idkdik2.github.io/data/img/avatar_1546999553444548699.png",
-    "description": "another level that continues the showcase of SMW FIX that was done by nintendp",
-    "main_image_url": "https://idkdik2.github.io/data/img/thumb_1571996661142655036.png",
-    "main_map_file_url": "https://idkdik2.github.io/data/maps/1571996661142655036.sfmb_map",
-    "reactions": "4"
-  },
-  {
     "thread_id": "1571998192831045662",
     "title": "All Themes SW FIX part 2",
     "author_name": "JollyWay",
@@ -371,7 +360,7 @@
     "description": "i had to fix some things in the orignal one now its back up !",
     "main_image_url": "https://idkdik2.github.io/data/img/thumb_1571998192831045662.png",
     "main_map_file_url": "https://idkdik2.github.io/data/maps/1571998192831045662.sfmb_map",
-    "reactions": "5"
+    "reactions": "4"
   },
   {
     "thread_id": "1572328697489395872",
@@ -756,7 +745,7 @@
     "description": "Una recreación del Nivel 4-4 de New Super Mario Bros, incluyendo las minituberías gracias al pixel art.\n- El bloque ruleta que esta al lado del checkpoint se cambio por una estrella.\n- No hay subárea ya que normalmente necesitas una miniseta para entrar y Mario Multiverse no la tiene (ni las minituberias)\n- Por razones obvias, se intentó adaptar lo mejor posible la parte de las rampas\n- Este nivel usa un nuevo BGM de Forest, del mod de New Super Mario Bros DS en SMM2 (créditos a WillyMaker). Colócalo en Resources\\GameThemes\\NSMB DS\\BGM, de lo contrario el nivel no tendrá música\n\nDisfrutadlo!",
     "main_image_url": "https://idkdik2.github.io/data/img/thumb_1583635397534294107.png",
     "main_map_file_url": "https://idkdik2.github.io/data/maps/1583635397534294107.sfmb_map",
-    "reactions": "13"
+    "reactions": "14"
   },
   {
     "thread_id": "1584079476910850221",
