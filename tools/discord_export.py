@@ -192,7 +192,8 @@ def list_forum_threads(api, guild_id, channel_id):
         meta = thread.get("thread_metadata") or {}
         return (meta.get("create_timestamp") or "", int(thread["id"]))
 
-    return sorted(threads.values(), key=sort_key)
+    # Newest stages first so the newest level is at the top of stages.json.
+    return sorted(threads.values(), key=sort_key, reverse=True)
 
 
 def get_starter_message(api, thread_id):
